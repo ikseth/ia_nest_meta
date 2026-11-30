@@ -4,7 +4,7 @@
 - fecha: 2026-11-20
 - capa origen: `ia_nest_extended`
 - capa destino: `ia_nest_core`
-- estado: aceptado (tramo A entregado en core `v0.6.0`, core ADR 0054; tramo B pendiente)
+- estado: entregado (tramo A en core `v0.6.0`, core ADR 0054; tramo B en core `v0.7.0`, core ADR 0055)
 - tandas: tramo A en la tanda A de `H12`, tramo B en la tanda B (meta H12P6)
 - ajuste 2026-11-20 (meta H12P7, D1): el punto 1 del tramo A espera a meta `H13`
 
@@ -120,3 +120,13 @@ resumen ni preseleccion de aparatos, asi que:
   sean de lectura en ninguna vuelta, un proveedor no declarado nunca consultado
   y v1-ha sin empeorar. El criterio 1 de `H12` se anota como referencia; el 1 y
   la primera mitad del 6 pasan a `H13`.
+
+## Resolucion
+
+ENTREGADO en dos tramos (ia_nest_core#57). Tramo A en core `v0.6.0` (core ADR
+0054): contexto del turno, proveedores como techo y efecto lectura u orden; su
+punto 1 (el inventario de la casa) espera a meta `H13`. Tramo B en core `v0.7.0`
+(core ADR 0055), corregido en `v0.7.1`: el marco en el contexto del turno,
+preguntar lo que falta como resultado declarado y `restricted` (meta ADR 0019).
+Medido en el laboratorio en meta H12P8 (criterios 2, 3, 4, 5, 7 y segunda mitad
+del 6 de `H12`). Registrado el 2026-11-30.
