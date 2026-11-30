@@ -1,7 +1,7 @@
 # Hoja de ruta del ente
 
 Estado: activo
-Version: 0.22 - 2026-11-21 (proyecto general, aplicado en el laboratorio)
+Version: 0.23 - 2026-11-30 (H12 cerrado)
 
 Nivel 0 del plan (meta ADR 0014). Solo hitos, orden y estado. El detalle vive
 en el fichero de cada hito; un hito sin fichero aun no esta abierto.
@@ -25,7 +25,6 @@ de esos mapas mueve.
 | Id | Hito | Depende de | Estado |
 |---|---|---|---|
 | [H08](hitos/H08_entrada_de_la_familia.md) | Entrada de la familia: confirmador en Open WebUI y voz, `directo` con dominio fijo en Kodi (H08P17) | H06, H07, H09, trabajo de capa | abierto |
-| [H12](hitos/H12_establecimiento_de_la_conversacion.md) | Establecimiento de la conversacion: el ente sabe con quien habla (interlocutores como entidades), que recursos tiene (catalogo vivo) y fija el terreno comun al abrir cada conversacion; nace de la operacion supervisada (H08P11, H08P31) | operacion supervisada de H08 | abierto |
 | H13 | Conector Home Assistant - IA_NEST: el ente sabe que hay en la casa (entidades y areas con su id) para el catalogo de meta ADR 0018. Hoy el servidor MCP de Home Assistant no da ids de entidad ni de area (H12P7). Primero se mira que hace y planea el producto, despues la comunidad, y solo en el peor caso un MCP propio, disenado como tal. Recoge `extended CR-0007` (en espera), las clases `area` y `appliance`, el resumen y la preseleccion, el area del dispositivo en el marco y, del criterio de salida de `H12`, el 1 y la primera mitad del 6. Va detras de `H12` y antes de `H10` y `H11` | H12 | planificado |
 | H11 | Respuesta de las acciones en su canal: una accion pedida desde un canal (chat, voz, pantalla, agente) termina con su resultado, correcto o fallido, en ese mismo canal y queda registrada; hoy una accion larga contesta "en ello" y su resultado no vuelve (H08P27). Diseno en meta: criterio, ADR situado frente a las tareas largas de MCP, el ciclo de tareas de A2A y los webhooks, y trabajo por capa (borde, core, capas externas, consumidores). Base para conscience | H08, H12 | planificado |
 | H10 | Orquestador para la familia: la salida "complejo" del confirmador, `edge CR-0003`, no inventar cuando no entiende y un plan mas rapido; entra en Open WebUI por configuracion cuando pase su bateria (H08P17) | H08, H11, H12 | planificado |
@@ -120,3 +119,4 @@ capas.
 - [H05](hitos/cerrados/H05_borde_contra_el_directorio.md): borde contra el directorio (clave de API por cuenta, sin identidades en su configuracion) y punto REST/MCP, con fallo cerrado probado. Cerrado el 2026-10-28.
 - [H07](hitos/cerrados/H07_consumidores_uno_a_uno.md): consumidores uno a uno: Open WebUI por el directorio, Kodi y agente Linux con su cuenta y su clase (borde `v0.2.1`); Home Assistant, al diseno aparte vigilado. Cerrado el 2026-10-28.
 - [H09](hitos/cerrados/H09_home_assistant_al_ente.md): Home Assistant al ente: Luna por el ente, estado y control por `tool_contracts` (core `v0.5.0`) y la capa externa `v0.1.0` con catalogo cerrado; criterio 4 por experiencia, con la bateria v2 de referencia para la segunda GPU. Cerrado el 2026-11-09.
+- [H12](hitos/cerrados/H12_establecimiento_de_la_conversacion.md): establecimiento de la conversacion: el borde afirma cuenta, persona y dispositivo, extended compone y guarda el marco en la sesion y el core lo recibe aparte de la frase y pregunta lo que falta (meta ADR 0017-0020; borde `v0.3.0`, extended `v0.9.0`, core `v0.8.0`); criterio 1 y primera mitad del 6 a `H13`. Cerrado el 2026-11-30.

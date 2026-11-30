@@ -4,7 +4,7 @@
 - fecha: 2026-11-20
 - capa origen: `ia_nest_edge`
 - capa destino: `ia_nest_extended`
-- estado: propuesto
+- estado: entregado
 - tanda: B de `H12` (meta H12P6)
 
 ## Caso de uso motor
@@ -70,3 +70,13 @@ Con el alcance de extended: componer y guardar el marco es memoria y mecanismo,
 no juicio (0017, punto 4); como tratar a cada interlocutor sigue destinado a
 conscience (0017, punto 10). Toca extended ADR 0015 (la sesion gana el marco) y
 0004 (resolver contra entities): lo dispone extended en su ADR.
+
+## Resolucion
+
+ENTREGADO en extended `v0.8.0` (MINOR, extended ADR 0017; ia_nest_extended#103):
+cuenta, persona y dispositivo se transportan con su origen, extended compone el
+marco y lo guarda en `session_frames` (solo anadir, `seq 0` en la apertura). Lo
+corrigen `v0.8.1` y `v0.8.2` (el marco fuera de las llamadas internas) y `v0.9.0`
+lo coloca aparte de la frase (meta ADR 0020). Medido en el laboratorio en meta
+H12P8: criterio 5 de `H12`, el 100 % de las sesiones de Open WebUI y de Home
+Assistant con marco completo, tambien con uso real. Registrado el 2026-11-30.
